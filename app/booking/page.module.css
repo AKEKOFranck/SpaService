@@ -1,0 +1,86 @@
+.form_section {
+    background: #000;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+     background: 
+    linear-gradient(135deg, rgba(0,0,0,0.6), rgba(139, 94, 60, 0.4)),
+    url('/assets/fondS2.png');
+    background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+    
+}
+
+.form_container {
+    background: #111;
+    padding: 30px;
+    border-radius: 15px;
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.2);
+}
+
+.form_title {
+    color: gold;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.form_container input {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background: #222;
+    color: white;
+}
+
+.form_container input::placeholder {
+    color: #aaa;
+}
+
+.form_container button {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    background: gold;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form_container button:hover {
+    background: #ffd700cc;
+    transform: scale(1.05);
+}
+
+
+
+@media (max-width:700px) {
+ .form_section{
+    height: 150vh;
+ }
+
+ 
+.form_container input {
+   font-size: 1.2rem;
+}
+}
+
+
+
+@media (min-width:700px) and (max-width: 1000px) {
+ .form_container{
+    width: 400px;
+ }
+.form_container input {
+   font-size: 1.5rem;
+}
+}

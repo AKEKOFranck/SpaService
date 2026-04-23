@@ -1,0 +1,191 @@
+[
+  {
+    "slug": "massages",
+    "category": "Massages",
+    "services": [
+      {
+        "id": 1,
+        "title": "Massage relaxant",
+        "price": 18000,
+        "duration": 60,
+        "feature": [
+          "Huile essentielle",
+          "Détente musculaire",
+          "Réduction du stress"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Massage deep tissue",
+        "price": 20000,
+        "duration": 60,
+        "feature": [
+          "Massage profond",
+          "Soulage tensions",
+          "Idéal sportifs"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Massage aux pierres chaudes",
+        "price": 35000,
+        "duration": 90,
+        "feature": [
+          "Pierres volcaniques",
+          "Relaxation intense",
+          "Améliore circulation"
+        ]
+      }
+    ]
+  },
+
+  {
+    "slug": "soins-visage",
+    "category": "Soins du visage",
+    "services": [
+      {
+        "id": 1,
+        "title": "Nettoyage de peau",
+        "price": 8000,
+        "duration": 30,
+        "feature": [
+          "Élimine impuretés",
+          "Peau propre",
+          "Éclat du visage"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Soin hydratant",
+        "price": 15000,
+        "duration": 60,
+        "feature": [
+          "Hydratation profonde",
+          "Masque nourrissant",
+          "Peau douce"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Soin anti-âge premium",
+        "price": 25000,
+        "duration": 60,
+        "feature": [
+          "Anti-rides",
+          "Raffermit la peau",
+          "Boost collagène"
+        ]
+      }
+    ]
+  },
+
+  {
+    "slug": "soins-corps",
+    "category": "Soins du corps",
+    "services": [
+      {
+        "id": 1,
+        "title": "Gommage corps",
+        "price": 10000,
+        "duration": 30,
+        "feature": [
+          "Exfoliation naturelle",
+          "Peau lisse",
+          "Élimine cellules mortes"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Enveloppement corporel",
+        "price": 18000,
+        "duration": 60,
+        "feature": [
+          "Argile ou chocolat",
+          "Détox",
+          "Hydratation intense"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Rituel complet spa",
+        "price": 30000,
+        "duration": 90,
+        "feature": [
+          "Gommage + massage",
+          "Relaxation totale",
+          "Expérience premium"
+        ]
+      }
+    ]
+  },
+
+  {
+    "slug": "hammam",
+    "category": "Hammam",
+    "services": [
+      {
+        "id": 1,
+        "title": "Hammam vapeur",
+        "price": 8000,
+        "duration": 60,
+        "feature": [
+          "Ouverture des pores",
+          "Détente profonde",
+          "Détox du corps"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Sauna sec",
+        "price": 5000,
+        "duration": 30,
+        "feature": [
+          "Détox",
+          "Relaxation musculaire",
+          "Circulation sanguine"
+        ]
+      }
+    ]
+  },
+
+  {
+    "slug": "soins-rapides",
+    "category": "Soins rapides",
+    "services": [
+      {
+        "id": 1,
+        "title": "Manucure spa",
+        "price": 5000,
+        "duration": 30,
+        "feature": [
+          "Soins des mains",
+          "Hydratation",
+          "Beauté des ongles"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Pédicure spa",
+        "price": 8000,
+        "duration": 45,
+        "feature": [
+          "Soins des pieds",
+          "Relaxation",
+          "Douceur"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Pose vernis",
+        "price": 2000,
+        "duration": 15,
+        "feature": [
+          "Vernis classique",
+          "Finition propre",
+          "Couleurs au choix"
+        ]
+      }
+    ]
+  }
+]
+

@@ -1,0 +1,148 @@
+
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.page{
+  width: 100%;
+  height: 100vh;
+  width: 100%;
+  height: 120vh;
+   text-align: center;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+ background: 
+    linear-gradient(135deg, rgba(0,0,0,0.6), rgba(139, 94, 60, 0.4)),
+    url('/assets/fondHome.png');
+    background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+ 
+gap: 20px;
+}
+
+
+.title{
+  color: beige;
+  font-size: 3rem;
+  font-weight: 900;
+  position: relative;
+  top: -40px;
+}
+
+.desc{
+ max-width: 600px;
+    font-size: 1.05rem;
+    line-height: 1.9;
+    color: rgba(255, 255, 255, 0.85);
+    font-weight: 300;
+    letter-spacing: 0.5px;
+    font-family: 'Poppins', sans-serif;
+     position: relative;
+  top: -40px;
+}
+
+.choose{
+  display: flex;
+  flex-direction: row;
+  width: 40%;
+  height: auto;
+  justify-content: space-around;
+   position: relative;
+  top: -40px;
+}
+
+.link{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 15px 25px;
+  border-radius: 12px;
+
+  background: linear-gradient(145deg, #5a3a1e, #3b2412);
+  color: #fff;
+
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease-in-out;
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.link:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+  background: linear-gradient(145deg, #6b4423, #4a2d17);
+}
+
+@media (max-width:780px) {
+  .page{
+    height: 100vh;
+  }
+
+  .title{
+  color: beige;
+  font-size: 2.4rem;
+  font-weight: 900;
+  position: relative;
+  top: -10px;
+}
+
+.desc{
+  max-width: 300px;
+   font-size: 0.95rem;
+   font-weight: 600;
+  top: -10px;
+}
+
+.choose{
+  display: flex;
+  flex-direction: row;
+  width:100%;
+  height: auto;
+  justify-content: space-around;
+   position: relative;
+  top: 10px;
+}
+
+}
+
+@media (min-width:781px) and (max-width:1200px) {
+  
+  .title{
+  color: beige;
+  font-size: 3rem;
+  top: -80px;
+}
+
+.desc{
+  max-width: 500px;
+   font-size: 1.3rem;
+   font-weight: 600;
+  top: -80px;
+}
+
+.choose{
+  display: flex;
+  flex-direction: row;
+  width:50%;
+  height: auto;
+  justify-content: space-around;
+   position: relative;
+  top: -50px;
+}
+
+.link{
+  font-size: 1.3rem;
+}
+}
+
